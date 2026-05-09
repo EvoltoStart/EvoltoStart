@@ -72,8 +72,7 @@ CS Fundamentals      -> algorithms, data structures, problem solving
 ## Contact
 
 - GitHub: [@EvoltoStart](https://github.com/EvoltoStart)
-- Blog: 待补充
-- Email: 待补充
+- Email: evolestarstar@gmail.com
 
 ---
 

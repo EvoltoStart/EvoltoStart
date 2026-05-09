@@ -60,15 +60,6 @@ CS Fundamentals      -> algorithms, data structures, problem solving
 
 ---
 
-## GitHub Stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=EvoltoStart&show_icons=true&theme=tokyonight&hide_border=true" alt="EvoltoStart GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvoltoStart&layout=compact&theme=tokyonight&hide_border=true" alt="EvoltoStart top languages" />
-</p>
-
----
-
 ## Contact
 
 - GitHub: [@EvoltoStart](https://github.com/EvoltoStart)
